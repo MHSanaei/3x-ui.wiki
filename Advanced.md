@@ -25,7 +25,6 @@ To use the bot, you need to set the bot-related parameters in the panel, includi
 - `@every 10s` - Notify every 10 seconds 
 - `@every 10m` - Notify every 10 minutes 
 - `@every 8h` - Notify every 8 hours
-- `@hourly` - Hourly notification
 - `@daily` - Daily notification (00:00 in the morning)
 - `@weekly` - weekly notification
 
