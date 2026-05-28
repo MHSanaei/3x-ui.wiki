@@ -253,7 +253,7 @@ To enable the IP Limit functionality, you need to install `fail2ban` and its req
 
 # API Documentation
 
-- [API Documentation Postman](https://documenter.getpostman.com/view/5146551/2sBXwmPC6M)
+- [API Documentation Postman](https://documenter.getpostman.com/view/5146551/2sBXwnsBko)
 
 
 ## Geosites
