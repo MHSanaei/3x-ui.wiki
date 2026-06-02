@@ -1,4 +1,4 @@
-### 3X-UI
+### [3X-UI](https://github.com/MHSanaei/3x-ui/wiki)
 ##### Overview
 * [🏠 Home](https://github.com/MHSanaei/3x-ui/wiki)
 * [💻 Features](https://github.com/MHSanaei/3x-ui/wiki#features)
@@ -18,9 +18,10 @@
 * [➡️ Using Reverse proxy](https://github.com/MHSanaei/3x-ui/wiki/Configuration#reverse-proxy)
 * [🛜 API Documentation](https://github.com/MHSanaei/3x-ui/wiki/Configuration#api-documentation)
 * [🌎 Geosites](https://github.com/MHSanaei/3x-ui/wiki/Configuration#geosites)
+* [🧩 Custom Geo sources](https://github.com/MHSanaei/3x-ui/wiki/Configuration#custom-geosite--geoip-dat-sources)
 ##### Advanced
 * [💭 Setting Telegram bot](https://github.com/MHSanaei/3x-ui/wiki/Advanced#setting-telegram-bot)
 * [➡️ Setting Cloudflare WARP](https://github.com/MHSanaei/3x-ui/wiki/Advanced#setting-cloudflare-warp)
 * [➡️ Setting TOR proxy](https://github.com/MHSanaei/3x-ui/wiki/Advanced#setting-tor-proxy)
-##### Deprecated
+##### Troubleshooting
 * [❓ Common Questions & Problems](https://github.com/MHSanaei/3x-ui/wiki/Common-questions-and-problems)
